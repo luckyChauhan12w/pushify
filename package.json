@@ -1,0 +1,6 @@
+{
+  "name": "pushify",
+  "version": "1.0.6",
+  "description": "Beginner friendly git add + commit + push in one CLI",
+  "main": "index.js"
+}
